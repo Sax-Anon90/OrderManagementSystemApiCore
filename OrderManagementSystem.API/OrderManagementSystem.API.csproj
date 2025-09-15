@@ -10,4 +10,9 @@
     <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\OrderManagementSystem.Application\OrderManagementSystem.Application.csproj" />
+    <ProjectReference Include="..\OrderManagementSystem.Persistence\OrderManagementSystem.Persistence.csproj" />
+  </ItemGroup>
+
 </Project>
